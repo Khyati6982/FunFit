@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Manage Participants</title>
+        <link rel="stylesheet" type="text/css" href="css/style.css">
+    </head>
+    <body>
+        <h1>Participant Management</h1>
+		<form action="ParticipantServlet" method="post">
+    		<input type="hidden" name="action" value="add">
+    
+   	 		<div class="form-group">
+        		<label><strong>Name</strong></label>
+        		<input type="text" name="name" required>
+    		</div>
+
+    		<div class="form-group">
+        		<label><strong>Age</strong></label>
+        		<input type="number" name="age" required>
+    		</div>
+
+    		<div class="form-group">
+        		<label><strong>Email</strong></label>
+        		<input type="email" name="email" required>
+    		</div>
+
+    		<div class="form-group">
+        		<label><strong>Batch ID</strong></label>
+        		<input type="text" name="batchId" required>
+    		</div>
+
+    		<div class="form-buttons">
+        		<button type="submit">Add Participant</button>
+        		<button type="reset" class="cancel-btn">❌ Cancel</button> 
+    		</div>
+		</form>
+
+		<!-- Home Button - Placed Outside the Form -->
+		<div class="home-button-container">
+    		<a href="index.jsp">
+        		<button class="home-btn">🏠 Home</button>
+    		</a>
+		</div>
+    </body>
+</html>

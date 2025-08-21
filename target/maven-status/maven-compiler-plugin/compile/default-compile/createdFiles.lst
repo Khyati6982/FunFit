@@ -1,0 +1,8 @@
+com\funfit\dao\ParticipantDAO.class
+com\funfit\util\DatabaseTest.class
+com\funfit\controller\BatchServlet.class
+com\funfit\controller\ParticipantServlet.class
+com\funfit\model\Batch.class
+com\funfit\model\Participant.class
+com\funfit\dao\BatchDAO.class
+com\funfit\util\DatabaseConnection.class
